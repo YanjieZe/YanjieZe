@@ -35,13 +35,19 @@
 | [UKPGAN](https://github.com/qq456cvb/UKPGAN) | Self-supervised 3D keypoint detection. | [![Stars](https://img.shields.io/github/stars/qq456cvb/UKPGAN?style=flat)](https://github.com/qq456cvb/UKPGAN/stargazers) |
 | [World Model Survey](https://github.com/NTUMARS/Awesome-World-Model-for-Robotics-Policy) | Survey of world models for robot learning. | [![Stars](https://img.shields.io/github/stars/NTUMARS/Awesome-World-Model-for-Robotics-Policy?style=flat)](https://github.com/NTUMARS/Awesome-World-Model-for-Robotics-Policy/stargazers) |
 
+## Mac Apps
+
+| Project | Description | Stars |
+| --- | --- | --- |
+| [MissionClose Center](https://github.com/YanjieZe/MissionClose-Center) | Close a window directly from Mission Control with a large × at the center of its thumbnail. | [![Stars](https://img.shields.io/github/stars/YanjieZe/MissionClose-Center?style=flat)](https://github.com/YanjieZe/MissionClose-Center/stargazers) |
+| [LookBack](https://github.com/YanjieZe/LookBack) | Uses AirPods head tracking to blur your displays when you turn away and clear them when you turn back. | [![Stars](https://img.shields.io/github/stars/YanjieZe/LookBack?style=flat)](https://github.com/YanjieZe/LookBack/stargazers) |
+| [BlurNow](https://github.com/YanjieZe/BlurNow) | Cover every display with one keyboard shortcut. Press a key or move the pointer to bring them back. | [![Stars](https://img.shields.io/github/stars/YanjieZe/BlurNow?style=flat)](https://github.com/YanjieZe/BlurNow/stargazers) |
+| [NodePeek](https://github.com/YanjieZe/NodePeek) | Monitor GPU, CPU, and memory use on remote machines over SSH and see which jobs are using each GPU. | [![Stars](https://img.shields.io/github/stars/YanjieZe/NodePeek?style=flat)](https://github.com/YanjieZe/NodePeek/stargazers) |
+
 ## Tools
 
 | Project | Description | Stars |
 | --- | --- | --- |
-| [LookBack](https://github.com/YanjieZe/LookBack) | AirPods head tracking that blurs your Mac screen when you look away. | [![Stars](https://img.shields.io/github/stars/YanjieZe/LookBack?style=flat)](https://github.com/YanjieZe/LookBack/stargazers) |
-| [BlurNow](https://github.com/YanjieZe/BlurNow) | One shortcut to cover your Mac screen; touch anything to bring it back. | [![Stars](https://img.shields.io/github/stars/YanjieZe/BlurNow?style=flat)](https://github.com/YanjieZe/BlurNow/stargazers) |
-| [NodePeek](https://github.com/YanjieZe/NodePeek) | Remote GPU, CPU and memory monitoring for macOS. | [![Stars](https://img.shields.io/github/stars/YanjieZe/NodePeek?style=flat)](https://github.com/YanjieZe/NodePeek/stargazers) |
 | [URDF Viewer](https://urdf-viewer.yanjieze.com) | Inspect robot models in your browser. | — |
 | [SR Papers](https://sr.yanjieze.com) | Search robot learning papers in Science Robotics. | [![Stars](https://img.shields.io/github/stars/YanjieZe/SR-Paper-List?style=flat)](https://github.com/YanjieZe/SR-Paper-List/stargazers) |
 | [Humanoid Paper List](https://github.com/YanjieZe/awesome-humanoid-robot-learning) | Papers and resources on humanoid learning. | [![Stars](https://img.shields.io/github/stars/YanjieZe/awesome-humanoid-robot-learning?style=flat)](https://github.com/YanjieZe/awesome-humanoid-robot-learning/stargazers) |
