@@ -67,6 +67,7 @@
 | [URDF Viewer](https://urdf-viewer.yanjieze.com) | Inspect robot models in your browser. | — |
 | [SR Papers](https://sr.yanjieze.com) | Search robot learning papers in Science Robotics. | [![Stars](https://img.shields.io/github/stars/YanjieZe/SR-Paper-List?style=flat)](https://github.com/YanjieZe/SR-Paper-List/stargazers) |
 | [Humanoid Paper List](https://github.com/YanjieZe/awesome-humanoid-robot-learning) | Papers and resources on humanoid learning. | [![Stars](https://img.shields.io/github/stars/YanjieZe/awesome-humanoid-robot-learning?style=flat)](https://github.com/YanjieZe/awesome-humanoid-robot-learning/stargazers) |
+| [Agentic Robotics Paper List](https://github.com/YanjieZe/awesome-agentic-robotics) | Papers on how robots plan, act and improve through interaction. | [![Stars](https://img.shields.io/github/stars/YanjieZe/awesome-agentic-robotics?style=flat)](https://github.com/YanjieZe/awesome-agentic-robotics/stargazers) |
 | [Paper List](https://github.com/YanjieZe/Paper-List) | Research reading lists by topic and conference. | [![Stars](https://img.shields.io/github/stars/YanjieZe/Paper-List?style=flat)](https://github.com/YanjieZe/Paper-List/stargazers) |
 | [Robot Picasso](https://robot-picasso.yanjieze.com) | Robot drawing in physics simulation. | — |
 | [Robot Cook](https://robot-cook.yanjieze.com) | Bimanual cooking simulation and 3D replay. | — |
