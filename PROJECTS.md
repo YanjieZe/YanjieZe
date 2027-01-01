@@ -6,6 +6,7 @@
 
 | Project | Description | Stars |
 | --- | --- | --- |
+| [BEHAVIOR Humanoid](https://behavior-humanoid.stanford.edu/) | Humanoid loco-manipulation benchmark with 50 simulated tasks and 10,000 demonstrations. | [![Stars](https://img.shields.io/github/stars/BEHAVIOR-Humanoid/BEHAVIOR-Humanoid?style=flat)](https://github.com/BEHAVIOR-Humanoid/BEHAVIOR-Humanoid) |
 | [TWIST2](https://github.com/amazon-far/TWIST2) | Whole-body humanoid teleoperation and data collection. | [![Stars](https://img.shields.io/github/stars/amazon-far/TWIST2?style=flat)](https://github.com/amazon-far/TWIST2/stargazers) |
 | [GMR](https://github.com/YanjieZe/GMR) | Real-time human-to-humanoid motion retargeting. | [![Stars](https://img.shields.io/github/stars/YanjieZe/GMR?style=flat)](https://github.com/YanjieZe/GMR/stargazers) |
 | [TWIST](https://github.com/YanjieZe/TWIST) | Whole-body humanoid imitation and control. | [![Stars](https://img.shields.io/github/stars/YanjieZe/TWIST?style=flat)](https://github.com/YanjieZe/TWIST/stargazers) |
